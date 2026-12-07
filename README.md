@@ -63,11 +63,11 @@ class KrushangDesai:
 ## DEVELOPER TELEMETRY
 
 <div align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Krushang1818&theme=tokyonight&hide_border=true&background=00000000&ring=22D3EE&fire=EC4899&currStreakLabel=22D3EE" alt="GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Krushang1818&theme=tokyonight&hide_border=true&background=00000000&ring=22D3EE&fire=EC4899&currStreakLabel=22D3EE&v=2" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Krushang1818&theme=tokyo-night&hide_border=true&area=true&custom_title=Krushang%27s%20Contribution%20Graph" alt="Contribution graph" />
+  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
 </div>
 
 ---
