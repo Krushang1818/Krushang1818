@@ -14,13 +14,15 @@ Krushang1818/
 |-- assets/
 |   |-- ai-chess-banner.svg
 |   `-- footer-wave.svg
+|-- scripts/
+|   `-- activity-graph.mjs
 `-- .github/
     `-- workflows/
         |-- snake.yml
-        `-- profile-3d.yml
+        `-- activity-graph.yml
 ```
 
-The generated `profile-3d-contrib/` folder will appear automatically after the 3D workflow runs.
+The generated `assets/activity-graph.svg` will appear automatically after the activity graph workflow runs.
 
 ## 2. Commit and push
 
@@ -35,9 +37,9 @@ git push origin main
 Open the repository's **Actions** tab and manually run:
 
 1. `Generate contribution snake`
-2. `Generate 3D contribution calendar`
+2. `Generate activity graph`
 
-The snake workflow creates an orphan branch named `output`. The 3D workflow creates and commits the `profile-3d-contrib/` folder on `main`.
+The snake workflow creates an orphan branch named `output`. The activity graph workflow renders and commits `assets/activity-graph.svg` on `main`.
 
 ## 4. If an Action cannot push
 
@@ -61,5 +63,5 @@ Edit the `SYSTEM PROFILE` Python block in `README.md` whenever your focus change
 
 - GitHub profile READMEs do not run arbitrary JavaScript or page-level custom CSS.
 - The custom hero and footer use self-contained SVG animation, so they stay in your repository.
-- The contribution snake and 3D calendar are regenerated daily by GitHub Actions.
+- The contribution snake and activity graph are regenerated daily by GitHub Actions.
 - Several stats cards use public third-party endpoints. The profile still works if one of those services has temporary downtime; only that card will be unavailable.
