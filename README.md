@@ -67,7 +67,7 @@ class KrushangDesai:
 </div>
 
 <div align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+  <img width="100%" src="./assets/activity-graph.svg" alt="Activity telemetry graph" />
 </div>
 
 ---
